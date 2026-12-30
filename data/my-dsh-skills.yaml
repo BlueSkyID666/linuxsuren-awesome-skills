@@ -1,0 +1,8 @@
+name: my-dsh-skills
+link: https://github.com/LinuxSuRen/my-dsh-skills
+kind: Skill Collections
+creator: LinuxSuRen
+description: Personal skill library for DeepSeek Harness and compatible agents, covering engineering methods and skill maintenance.
+platforms: DeepSeek Harness, compatible agents
+stars: 2
+verified_at: 2026-12-30
