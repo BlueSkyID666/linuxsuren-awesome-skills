@@ -24,6 +24,8 @@
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Vincentwei1021 | Cinematic, editable product promos with Remotion, shot recipe cards, beat sync and sound design. | Claude Code, Codex |
 | [ai-product-video](https://github.com/dlazy-ai/ai-product-video) | dlazy-ai | Cinematic product promo skill with Remotion templates, shot recipes, music, voiceover, captions and B-roll. | Claude Code, Codex |
 | [product-launch-video-skill](https://github.com/memex-lab/product-launch-video-skill) | memex-lab | Create cinematic product launch videos from briefs, screenshots, recordings and brand assets. | Claude Code, Codex |
+| [huashu-motion](https://github.com/alchaincyf/huashu-motion) | Alchain | Agent workflow for product launch films, animation, music and point-and-edit browser review. | Claude Code, Codex, Cursor, OpenClaw |
+| [Seedance.skill](https://github.com/alchaincyf/seedance-skill) | Alchain | White-model-driven camera planning, geometry checks and aligned prompts for AI video generation. | Claude Code, Codex, Cursor, OpenClaw |
 
 ## Product Demo
 
